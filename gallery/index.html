@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Interactive Photo Gallery</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 20px;
+        }
+        #image {
+            width: 400px;
+            height: 300px;
+            line-height: 300px;
+            margin: 20px auto;
+            border: 2px solid #ccc;
+            background-size: cover;
+            background-position: center;
+            color: #333;
+            font-weight: bold;
+        }
+        .thumb {
+            width: 100px;
+            margin: 10px;
+            cursor: pointer;
+            border: 2px solid transparent;
+            transition: border 0.3s;
+        }
+        .thumb:hover {
+            border: 2px solid blue;
+        }
+    </style>
+</head>
+<body>
+    <h1>Interactive Photo Gallery</h1>
+    
+    <div id="image">Hover over an image below to display here.</div>
+
+    <div id="thumbnails">
+        <img src="bddad88b804e252ca71a967b63f0eb7c.jpg" alt="cat" class="thumb"
+             onmouseover="upDate(this)" onmouseout="undo()">
+        <img src="7fdd181a267013119caa8a4ea6fa8f4b.jpg" alt="cat" class="thumb"
+             onmouseover="upDate(this)" onmouseout="undo()">
+        <img src="6de07fbaa0ad138059e30277331d277f.jpg" alt="cat" class="thumb"
+             onmouseover="upDate(this)" onmouseout="undo()">
+        <img src="4eb650cee14fb0a59336a7116d7ce538.jpg" alt="cat" class="thumb"
+             onmouseover="upDate(this)" onmouseout="undo()">
+        <img src="2c135e57800193ccddde0822a706ce67.jpg" alt="cat" class="thumb"
+             onmouseover="upDate(this)" onmouseout="undo()">
+        <img src="2b4e845ff69d4b56d96eb6e7e151d470.jpg" alt="cat" class="thumb"
+             onmouseover="upDate(this)" onmouseout="undo()">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
